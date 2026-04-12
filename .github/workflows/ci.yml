@@ -49,7 +49,16 @@ jobs:
         with:
           fetch-depth: 0
 
+      # Install and run gitleaks directly instead of via gitleaks-action.
+      # The action's default behavior diffs from <prev-commit>^..HEAD
+      # which fails on pushes that include the initial commit
+      # (no parent to diff against). A direct `gitleaks detect` scans
+      # the working tree + full history without that gotcha.
+      - name: Install gitleaks
+        run: |
+          GITLEAKS_VERSION=8.24.3
+          curl -sSL "https://github.com/gitleaks/gitleaks/releases/download/v${GITLEAKS_VERSION}/gitleaks_${GITLEAKS_VERSION}_linux_x64.tar.gz" \
+            | sudo tar -xz -C /usr/local/bin gitleaks
+
       - name: Run gitleaks
-        uses: gitleaks/gitleaks-action@v2
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gitleaks detect --source . --verbose --redact --exit-code 1
