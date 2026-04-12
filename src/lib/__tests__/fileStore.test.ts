@@ -108,7 +108,7 @@ describe('fileStore relational integrity', () => {
   it('preserves event taskId/projectId references when events are added', () => {
     const project = addProject({ name: 'Sprint' });
     const task = addTask({ title: 'Ship it', projectId: project.id });
-    const event = addEvent({
+    addEvent({
       title: 'Review',
       date: '2026-06-01',
       taskId: task.id,
