@@ -1,0 +1,259 @@
+{
+  "projects": [
+    {
+      "id": "proj-website-redesign",
+      "name": "Website Redesign",
+      "description": "Rebuild the marketing site on Next.js with a new design system and better page-load scores.",
+      "status": "active",
+      "color": "#00b4d8",
+      "icon": "🎨",
+      "createdAt": "2026-03-01T10:00:00Z",
+      "updatedAt": "2026-04-05T10:00:00Z"
+    },
+    {
+      "id": "proj-api-v2",
+      "name": "API v2",
+      "description": "Design and ship the second-generation public API: versioned routes, typed schemas, better errors.",
+      "status": "active",
+      "color": "#0891b2",
+      "icon": "🔌",
+      "createdAt": "2026-02-15T10:00:00Z",
+      "updatedAt": "2026-04-09T10:00:00Z"
+    },
+    {
+      "id": "proj-onboarding",
+      "name": "Onboarding Overhaul",
+      "description": "Cut time-to-first-value by 50% with a scripted onboarding flow and in-product checklist.",
+      "status": "active",
+      "color": "#06d6a0",
+      "icon": "🚀",
+      "createdAt": "2026-03-10T10:00:00Z",
+      "updatedAt": "2026-04-08T10:00:00Z"
+    },
+    {
+      "id": "proj-docs",
+      "name": "Docs Rewrite",
+      "description": "Move off the legacy docs generator, adopt a content-first structure, add runnable examples.",
+      "status": "on_hold",
+      "color": "#f59e0b",
+      "icon": "📚",
+      "createdAt": "2026-01-20T10:00:00Z",
+      "updatedAt": "2026-03-12T10:00:00Z"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "task-hero-copy",
+      "title": "Write new hero-section copy",
+      "description": "Three variants focused on the core value prop. Send to team for review.",
+      "status": "done",
+      "priority": "high",
+      "projectId": "proj-website-redesign",
+      "dueDate": "2026-04-08",
+      "tags": ["copy", "marketing"],
+      "createdAt": "2026-04-01T09:00:00Z",
+      "updatedAt": "2026-04-07T16:00:00Z",
+      "completedAt": "2026-04-07T16:00:00Z"
+    },
+    {
+      "id": "task-color-tokens",
+      "title": "Refactor color tokens to CSS variables",
+      "description": "Replace hardcoded hex values with var(--color-*) across all components.",
+      "status": "done",
+      "priority": "medium",
+      "projectId": "proj-website-redesign",
+      "dueDate": "2026-04-05",
+      "tags": ["design-system", "refactor"],
+      "createdAt": "2026-03-25T09:00:00Z",
+      "updatedAt": "2026-04-04T14:00:00Z",
+      "completedAt": "2026-04-04T14:00:00Z"
+    },
+    {
+      "id": "task-hero-image",
+      "title": "Commission hero illustration",
+      "description": "Brief the illustrator, approve concepts, get final SVG.",
+      "status": "in_progress",
+      "priority": "medium",
+      "projectId": "proj-website-redesign",
+      "dueDate": "2026-04-18",
+      "tags": ["design"],
+      "createdAt": "2026-04-02T09:00:00Z",
+      "updatedAt": "2026-04-09T10:00:00Z",
+      "completedAt": null
+    },
+    {
+      "id": "task-api-schema",
+      "title": "Draft v2 schema (OpenAPI 3.1)",
+      "description": "Break out users/accounts/auth into separate schema files. Add examples for every endpoint.",
+      "status": "in_progress",
+      "priority": "urgent",
+      "projectId": "proj-api-v2",
+      "dueDate": "2026-04-15",
+      "tags": ["api", "spec"],
+      "createdAt": "2026-03-28T09:00:00Z",
+      "updatedAt": "2026-04-10T11:00:00Z",
+      "completedAt": null
+    },
+    {
+      "id": "task-api-versioning",
+      "title": "Decide versioning strategy",
+      "description": "Path-based (/v2/…) vs header-based. Write up tradeoffs and circulate.",
+      "status": "done",
+      "priority": "high",
+      "projectId": "proj-api-v2",
+      "dueDate": "2026-03-20",
+      "tags": ["api", "decision"],
+      "createdAt": "2026-03-01T09:00:00Z",
+      "updatedAt": "2026-03-19T17:00:00Z",
+      "completedAt": "2026-03-19T17:00:00Z"
+    },
+    {
+      "id": "task-api-errors",
+      "title": "Error-format RFC",
+      "description": "Standardize on RFC 7807 Problem Details. Write migration notes for existing v1 errors.",
+      "status": "todo",
+      "priority": "high",
+      "projectId": "proj-api-v2",
+      "dueDate": "2026-04-22",
+      "tags": ["api", "spec"],
+      "createdAt": "2026-04-06T09:00:00Z",
+      "updatedAt": "2026-04-06T09:00:00Z",
+      "completedAt": null
+    },
+    {
+      "id": "task-onboarding-flow",
+      "title": "Map the ideal first-run flow",
+      "description": "Whiteboard the happy path. Note every place a user could drop off.",
+      "status": "done",
+      "priority": "high",
+      "projectId": "proj-onboarding",
+      "dueDate": "2026-03-25",
+      "tags": ["ux", "research"],
+      "createdAt": "2026-03-11T09:00:00Z",
+      "updatedAt": "2026-03-24T15:00:00Z",
+      "completedAt": "2026-03-24T15:00:00Z"
+    },
+    {
+      "id": "task-onboarding-checklist",
+      "title": "Build in-product checklist component",
+      "description": "React component with progress bar, dismiss-once behavior, localStorage persistence.",
+      "status": "in_progress",
+      "priority": "medium",
+      "projectId": "proj-onboarding",
+      "dueDate": "2026-04-20",
+      "tags": ["frontend"],
+      "createdAt": "2026-03-28T09:00:00Z",
+      "updatedAt": "2026-04-09T14:00:00Z",
+      "completedAt": null
+    },
+    {
+      "id": "task-onboarding-email",
+      "title": "Welcome email sequence (3 touches)",
+      "description": "Day 0, day 2, day 7. Each email targets a different activation milestone.",
+      "status": "todo",
+      "priority": "medium",
+      "projectId": "proj-onboarding",
+      "dueDate": "2026-04-25",
+      "tags": ["email", "growth"],
+      "createdAt": "2026-04-07T09:00:00Z",
+      "updatedAt": "2026-04-07T09:00:00Z",
+      "completedAt": null
+    },
+    {
+      "id": "task-docs-audit",
+      "title": "Audit current docs coverage",
+      "description": "Which endpoints/features are documented, which aren't, which are wrong.",
+      "status": "todo",
+      "priority": "low",
+      "projectId": "proj-docs",
+      "dueDate": null,
+      "tags": ["docs"],
+      "createdAt": "2026-01-22T09:00:00Z",
+      "updatedAt": "2026-01-22T09:00:00Z",
+      "completedAt": null
+    },
+    {
+      "id": "task-renew-ssl",
+      "title": "Renew staging SSL cert",
+      "description": "Expires April 30. Use the Let's Encrypt auto-renew script.",
+      "status": "todo",
+      "priority": "urgent",
+      "projectId": null,
+      "dueDate": "2026-04-28",
+      "tags": ["ops"],
+      "createdAt": "2026-04-08T09:00:00Z",
+      "updatedAt": "2026-04-08T09:00:00Z",
+      "completedAt": null
+    },
+    {
+      "id": "task-backup-audit",
+      "title": "Audit weekly backup job",
+      "description": "Confirm the cron is firing and the artifacts are actually restorable.",
+      "status": "todo",
+      "priority": "medium",
+      "projectId": null,
+      "dueDate": "2026-04-17",
+      "tags": ["ops"],
+      "createdAt": "2026-04-05T09:00:00Z",
+      "updatedAt": "2026-04-05T09:00:00Z",
+      "completedAt": null
+    }
+  ],
+  "events": [
+    {
+      "id": "evt-design-review",
+      "title": "Website redesign review",
+      "description": "Walk through hero and homepage mocks with the team.",
+      "date": "2026-04-14",
+      "time": "14:00",
+      "endTime": "15:00",
+      "color": "#00b4d8",
+      "taskId": "task-hero-image",
+      "projectId": "proj-website-redesign"
+    },
+    {
+      "id": "evt-api-sync",
+      "title": "API v2 schema sync",
+      "description": "Align with backend on the draft OpenAPI schema.",
+      "date": "2026-04-15",
+      "time": "10:30",
+      "endTime": "11:30",
+      "color": "#0891b2",
+      "taskId": "task-api-schema",
+      "projectId": "proj-api-v2"
+    },
+    {
+      "id": "evt-onboarding-demo",
+      "title": "Onboarding flow demo",
+      "description": "Demo the new first-run flow to product + support.",
+      "date": "2026-04-18",
+      "time": "15:00",
+      "endTime": "15:45",
+      "color": "#06d6a0",
+      "taskId": "task-onboarding-checklist",
+      "projectId": "proj-onboarding"
+    },
+    {
+      "id": "evt-ops-ssl",
+      "title": "SSL cert renewal",
+      "description": "Staging cert renewal window. Block 30 min.",
+      "date": "2026-04-28",
+      "time": "09:00",
+      "endTime": "09:30",
+      "color": "#f59e0b",
+      "taskId": "task-renew-ssl",
+      "projectId": null
+    },
+    {
+      "id": "evt-retro",
+      "title": "April retro",
+      "description": "What worked, what didn't, what to try in May.",
+      "date": "2026-04-30",
+      "time": "16:00",
+      "endTime": "17:00",
+      "color": "#8b5cf6",
+      "taskId": null,
+      "projectId": null
+    }
+  ]
+}

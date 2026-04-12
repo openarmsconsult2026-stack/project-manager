@@ -1,0 +1,13 @@
+title = "gitleaks config for project-manager"
+
+# project-manager has no external API integrations and no secrets by
+# design. The allowlist below only silences the config file itself and
+# lockfile-style false positives.
+
+[allowlist]
+description = "Known false positives"
+paths = [
+  '''\.gitleaks\.toml$''',
+  '''SECURITY\.md$''',
+  '''package-lock\.json$''',
+]
